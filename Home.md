@@ -1,0 +1,1 @@
+This Program is Simple Dictionary for android5+ With Xamarin and SQLite
